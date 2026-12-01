@@ -16,7 +16,6 @@ I'm a final-year Software Engineering student who enjoys the backend side of sof
 
 - ⚙️ Building web applications and REST APIs with **Laravel**, **PHP** & **MySQL**
 - 📚 Interested in software architecture, clean code & database design
-- 🤝 Open to internship and junior backend opportunities
 
 ## 🛠️ Tech Stack
 
